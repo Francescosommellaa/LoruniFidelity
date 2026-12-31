@@ -1,2 +1,3 @@
-# LoruniCard
-La card digitale Loruni per Apple Wallet e Google Wallet.
+# LoruniFidelity
+
+La fidelity card digitale di Loruni per Apple Wallet e Google Wallet.
